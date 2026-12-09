@@ -6,8 +6,8 @@
 class Rusticprofile < Formula
   desc "Local, per-machine scheduler and orchestrator for rustic backups"
   homepage "https://github.com/l1a/rusticprofile"
-  url "https://github.com/l1a/rusticprofile/archive/refs/tags/v0.2.69.tar.gz"
-  sha256 "ea80c3b494003c515ec7935377dd520140baa1e20d488139aa7a872d378857de"
+  url "https://github.com/l1a/rusticprofile/archive/refs/tags/v0.2.72.tar.gz"
+  sha256 "cf8d9a1dd1a97c43768ce1cf88345d662aa3895d29be8db5760c6347b439851d"
   license "GPL-3.0-or-later"
   head "https://github.com/l1a/rusticprofile.git", branch: "main"
 
